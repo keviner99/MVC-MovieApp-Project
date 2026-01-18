@@ -21,7 +21,6 @@ C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\scopedcss\bundle\MvcMovie.styles.css
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\scopedcss\projectbundle\MvcMovie.bundle.scp.css
-C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\compressed\8151r5ozgn-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\compressed\dqa1xiugtd-{0}-61n19gt1b8-61n19gt1b8.gz
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\compressed\6clnpnw2tb-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\compressed\gln79jq0fq-{0}-bqjiyaj88i-bqjiyaj88i.gz
@@ -365,3 +364,4 @@ C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.AssemblyReference.cache
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.Up2Date
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\MvcMovie.sourcelink.json
+C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\compressed\8151r5ozgn-{0}-inps18lh9s-inps18lh9s.gz
