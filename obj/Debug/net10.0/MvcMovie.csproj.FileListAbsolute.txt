@@ -364,3 +364,4 @@ C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.AssemblyReference.cache
 C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\MvcMovie.csproj.Up2Date
+C:\Kevin\BYU-Idaho\2026\term 1\CSE 325 .NET Software Development\Week 2\MvcMovie\MvcMovie\obj\Debug\net10.0\MvcMovie.sourcelink.json
